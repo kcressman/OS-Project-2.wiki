@@ -1,4 +1,3 @@
-# Results
 presentation and discussion of results comparing all scenarios:
 <li>A comparison of the total amount of real time in nanoseconds that each scenario took to complete</li>
 <li>A comparison of how constraining system memory affected process completion in scenarios 2,3,and 4</li>
