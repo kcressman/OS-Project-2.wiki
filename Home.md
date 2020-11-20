@@ -2,4 +2,4 @@
 
 ### Group 2 3: Keila C and Sam F
 
-The following will be a simulation comparing c++ malloc()/free() to our own functions. The first scenario will use the previous 2 system calls. The second scenario will implement (Best Fit, Worst Fit, Next Fit, First Fit) algorithm to deal with memory management using 10MB. Scenario three and four are similar to scenario 2 but differ in memory. Scenario three uses 5MB and four uses 1MB. After all scenarios are run there will be a display of: How long in nanoseconds it took each scenario to run and which processes did not get to run.
+The following will be a simulation comparing C++ malloc() and free() to our own my_malloc() and my_free() functions. The first scenario will use the original 2 system calls. The second scenario will implement the First Fit algorithm to handle memory management using 10MB. Scenario three and four are similar to scenario 2 but differ in memory. One using only 5MB and the other using 1MB which will cause some processes to never enter the system. The final output will show the completion time in nanoseconds starting once the first process enters the system.
