@@ -1,4 +1,6 @@
 Our simulator begins with asking the user what seed it would like to start with. This seed is then placed in the Mersenne Twister random number generator and using the uniform distribution helps us keep within range the assignments of memory and service times for the 40 processes. Next, a menu will appear with the options to start at a selected scenario. Right now we have #6 in the menu working to test and make sure all processes are within the right requirements.
-For storage we are using structs for the processors and processes. Since structs are like dictionaries they can store the object we need with different data types as its attributes. 
+Structs are used throughout the program for storage. Structs are considered to be like "fancy arrays"(Dr. Helsing), they can store the object we need with different data types as its attributes. The processor struct setup has 2 variables. The first is a long long to store the speed because it is such a large number. The second is an integer to store the memory size. The processes struct setup has 2 variables as well. A long long is declared to store the service times and an integer to store the memory size.
+-how were structs used
+-how were structs modified
 The main() function has the menu. The generateProcesses() function is what creates the service times and memory requirements for the processes. It has a queue for the processes and the seed that was asked by the user in the beginning.
 ***more functions to come***
